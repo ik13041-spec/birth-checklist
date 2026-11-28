@@ -234,7 +234,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
     <section class="panel active" id="panel-map" role="tabpanel" aria-label="오피스 맵">
       <div class="card">
         <span class="chip">👑 지우 비서실 본부</span>
-        <h2 class="card-title">지우 님, 5개 파트가 대기 중이에요</h2>
+        <h2 class="card-title">지우 님, 5개 파트 저녁 현황이에요</h2>
         <p class="card-desc">방이나 캐릭터를 눌러 보세요. 파트별 최근 보고와 진행 상황을 바로 볼 수 있어요.</p>
       </div>
 
@@ -242,6 +242,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
         <button class="pill on" id="moveToggle" type="button" aria-pressed="true">✨ 움직임 ON</button>
         <span class="pill"><span class="dot" aria-hidden="true"></span>5개 파트 가동</span>
         <span class="pill">👥 봄이 외 5파트</span>
+        <span class="pill">🕖 19:00 갱신 완료</span>
       </div>
 
       <div class="map-card" id="officeMap">
@@ -257,24 +258,15 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <button class="badge" type="button" data-part="lounge" style="left:83%;top:62%;animation-delay:-1.9s"><span class="b-emoji" aria-hidden="true">☕</span>라운지</button>
         </div>
       </div>
-      <p class="map-hint">움직이는 파트 배지를 탭하면 오늘(11/28) 기준 진행 현황이 열려요</p>
+      <p class="map-hint">움직이는 파트 배지를 탭하면 오늘(11/28) 저녁 7시 기준 진행 현황이 열려요</p>
     </section>
 
     <!-- ============ 회의실 ============ -->
     <section class="panel" id="panel-meeting" role="tabpanel" aria-label="회의실">
       <div class="card">
         <span class="chip">💬 회의실 · 결정 대기</span>
-        <h2 class="card-title">지우 님 답만 기다리는 안건 5건</h2>
+        <h2 class="card-title">지우 님 답만 기다리는 안건 3건</h2>
         <p class="card-desc">제가 준비해 둔 안건이에요. 고르시면 바로 이어서 처리할게요.</p>
-      </div>
-
-      <div class="card">
-        <div class="sched-top" style="margin-bottom:2px">
-          <div class="sched-title"><span class="e" aria-hidden="true">🔍</span><span>워드프레스 조회수 확인 방법</span></div>
-          <span class="time soon">오늘 중</span>
-        </div>
-        <p class="card-desc" style="margin-top:10px">오늘 08:47에 <b>Google 계정</b> 로그인까지는 됐는데, Search Console에 <b>lifecarenote.com</b> 속성이 없었어요. 지금 연결된 건 <b>yeonuday.tistory.com</b> 하나뿐이에요.</p>
-        <p class="card-sub">① WordPress.com(Jetpack) 통계 ② Search Console 소유권 재확인 ③ 다른 Google 계정 ④ 며칠 더 발행 후 보기 — 넷 중 하나만 골라주세요.</p>
       </div>
 
       <div class="card">
@@ -288,11 +280,11 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
 
       <div class="card">
         <div class="sched-top" style="margin-bottom:2px">
-          <div class="sched-title"><span class="e" aria-hidden="true">🧸</span><span>연우 학습·놀이 후속</span></div>
+          <div class="sched-title"><span class="e" aria-hidden="true">🧸</span><span>연우 학습·놀이 다음 단계</span></div>
           <span class="time">3건</span>
         </div>
-        <p class="card-desc" style="margin-top:10px">웅진 한글깨치기 15분 <b>월 47,000원</b>으로 저녁 방문 조율 중이고, 만 2세 워크북 3종(나우에듀 14,900원 · 블루래빗 7,650원 · 지능업 2,700원)은 고르기만 하면 돼요.</p>
-        <p class="card-sub">놀이 미니게임도 단어 추가 / 새 게임 / 먼저 연우랑 해보기 중 하나만 알려주세요.</p>
+        <p class="card-desc" style="margin-top:10px">오늘 <b>윙크 스타일 놀이 워크북 1탄</b>은 배포를 마쳤어요. 이제 웅진 한글깨치기 15분 <b>월 47,000원</b> 저녁 방문 조율과, 만 2세 워크북 3종(나우에듀 14,900원 · 블루래빗 7,650원 · 지능업 2,700원) 중 고르기만 남았어요.</p>
+        <p class="card-sub">워크북 2탄을 더 만들지, 학습지로 갈지도 알려주시면 바로 움직일게요.</p>
       </div>
 
       <div class="card">
@@ -301,15 +293,12 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <span class="time soon">오늘 19:30 종료</span>
         </div>
         <p class="card-desc" style="margin-top:10px">lifecarenote.com SEO 플러그인 PRO <b>€3.99/월</b>(정가 €7.99), Business €10.99, Agency €22.99에요. 30일 환불 보장이 붙어 있어요.</p>
-        <p class="card-sub">지금은 무료판으로도 글 발행은 문제없으니, 급하지 않으시면 넘겨도 괜찮다고 봐요.</p>
+        <p class="card-sub">지금은 무료판으로도 글 발행은 문제없으니, 따로 말씀 없으시면 이번 프로모는 넘어가고 다음 세일 때 다시 알려드릴게요.</p>
       </div>
 
       <div class="card">
-        <div class="sched-top" style="margin-bottom:2px">
-          <div class="sched-title"><span class="e" aria-hidden="true">🛒</span><span>쿠팡 리뷰 14시 알림 유지 여부</span></div>
-          <span class="time">답 대기</span>
-        </div>
-        <p class="card-desc" style="margin-top:10px">미작성 리뷰가 0건이 된 뒤로 매일 14:00 알림을 <b>유지 / 일시정지 / 종료</b> 중 어떻게 할지 물어봤는데 아직 답을 못 들었어요. 그동안에도 알림은 정상으로 돌고 있어요.</p>
+        <span class="chip">✅ 오늘 정리된 것</span>
+        <p class="card-desc" style="margin-top:11px">쿠팡 리뷰 14:00 알림은 <b>계속 유지</b>(미작성 0건이면 조용히 넘어감)로 정리했고, 워드프레스 조회수는 <b>Jetpack Stats</b>로 확인하는 걸로 끝냈어요. 약콩두유 후기 알림 스케줄도 완료 처리했어요.</p>
       </div>
     </section>
 
@@ -326,7 +315,15 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <div class="sched-title"><span class="e" aria-hidden="true">☀️</span><span>아침 종합 브리핑</span></div>
           <span class="time">매일 07:00</span>
         </div>
-        <p>동네 날씨·미세먼지, 핵심 뉴스, 그리고 지난 24시간 Gmail·Drive·Notion·GitHub 전수 스캔 결과를 한 번에 보고해요.</p>
+        <p>동네 날씨·미세먼지, 핵심 뉴스, 그리고 지난 24시간 Gmail·Drive·Notion·GitHub 전수 스캔 결과를 한 번에 보고해요. 이 화면도 함께 갱신해요.</p>
+      </div>
+
+      <div class="sched">
+        <div class="sched-top">
+          <div class="sched-title"><span class="e" aria-hidden="true">🏙️</span><span>저녁 자동 업데이트</span></div>
+          <span class="time">매일 19:00</span>
+        </div>
+        <p>그날 쌓인 리뷰·포인트·설문·발행 결과를 실제 계정에서 다시 확인해 이 화면을 저녁 7시 기준으로 채워요.</p>
       </div>
 
       <div class="sched">
@@ -334,7 +331,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <div class="sched-title"><span class="e" aria-hidden="true">🎁</span><span>공공기관 기프티콘 설문 탐색</span></div>
           <span class="time">매일 09:00</span>
         </div>
-        <p>공공기관·지자체 설문과 이벤트를 훑어 지우 님 명의로 응모해요. 이미 한 건은 장부로 대조해 다시 신청하지 않아요. (누적 26건)</p>
+        <p>공공기관·지자체 설문과 이벤트를 훑어 지우 님 명의로 응모해요. 이미 한 건은 장부로 대조해 다시 신청하지 않아요. (누적 30건)</p>
       </div>
 
       <div class="sched">
@@ -342,7 +339,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <div class="sched-title"><span class="e" aria-hidden="true">💰</span><span>네이버페이 클릭 미션 자동 수거</span></div>
           <span class="time">매일 09:01</span>
         </div>
-        <p>혜택 페이지의 무료 클릭·체류형 적립만 골라 수거하고, 작업 전후 잔액을 대조해 보고해요. (현재 2,259원)</p>
+        <p>혜택 페이지의 무료 클릭·체류형 적립만 골라 수거하고, 작업 전후 잔액을 대조해 보고해요. (현재 2,283원)</p>
       </div>
 
       <div class="sched">
@@ -350,7 +347,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <div class="sched-title"><span class="e" aria-hidden="true">🛒</span><span>쿠팡 리뷰 일일 점검</span></div>
           <span class="time">매일 14:00</span>
         </div>
-        <p>미작성 상품평을 확인해 3~5건씩 초안을 올려요. 계정 제재를 피하려고 건당 15~20초 간격으로만 등록해요. (작성 68건, 2,779점)</p>
+        <p>미작성 상품평을 확인해 3~5건씩 초안을 올려요. 계정 제재를 피하려고 건당 15~20초 간격으로만 등록해요. (작성 69건, 3,131점 · 미작성 0건이면 알림 없이 넘어가요)</p>
       </div>
 
       <div class="sched">
@@ -362,14 +359,6 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
       </div>
 
       <div class="sec-head">예약된 일회성 미션</div>
-
-      <div class="sched">
-        <div class="sched-top">
-          <div class="sched-title"><span class="e" aria-hidden="true">🥛</span><span>약콩두유 쿠팡체험단 후기 알림</span></div>
-          <span class="time">11/29 10:00</span>
-        </div>
-        <p>사진과 한 줄 소감을 보내주시면 200자 이상 후기를 써서 바로 등록해 드려요.</p>
-      </div>
 
       <div class="sched">
         <div class="sched-top">
@@ -402,6 +391,16 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
         </div>
         <p>11/25 불소도포 후 2개월째 되는 날과 일주일 전에 치과 재방문을 챙겨드려요.</p>
       </div>
+
+      <div class="sec-head">오늘(11/28) 마친 일</div>
+
+      <div class="sched">
+        <div class="sched-top">
+          <div class="sched-title"><span class="e" aria-hidden="true">✅</span><span>약콩두유 후기 · 워크북 1탄 · 조회수 측정</span></div>
+          <span class="time">3건 완료</span>
+        </div>
+        <p>약콩두유 포토리뷰를 등록해 <b>3,131점</b>을 넘었고, 연우 놀이 워크북 1탄을 배포했고, 워드프레스 최근 7일 조회수(<b>13회</b>)를 처음 확인했어요.</p>
+      </div>
     </section>
 
     <!-- ============ 비서현황 ============ -->
@@ -415,23 +414,23 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
       <div class="grid">
         <div class="stat">
           <div class="s-top"><span aria-hidden="true">🛒</span>쿠팡 리뷰</div>
-          <div class="num">68<small>건</small> · 2,779<small>점</small></div>
-          <p class="note">미작성 0건 · 만 점 목표</p>
+          <div class="num">69<small>건</small> · 3,131<small>점</small></div>
+          <p class="note">미작성 1건 · 만 점 목표</p>
         </div>
         <div class="stat">
           <div class="s-top"><span aria-hidden="true">💰</span>네이버페이</div>
-          <div class="num">2,259<small>원</small></div>
+          <div class="num">2,283<small>원</small></div>
           <p class="note">적립 예정 298원</p>
         </div>
         <div class="stat">
           <div class="s-top"><span aria-hidden="true">🎁</span>공공 설문 응모</div>
-          <div class="num">26<small>건</small></div>
-          <p class="note">11/27 +7건 · 발표 11/26~12/11</p>
+          <div class="num">30<small>건</small></div>
+          <p class="note">11/28 +4건 · 12월 초 발표</p>
         </div>
         <div class="stat">
           <div class="s-top"><span aria-hidden="true">📝</span>워드프레스</div>
           <div class="num">#411<small>발행</small></div>
-          <p class="note">11/27 · 라이브 확인</p>
+          <p class="note">최근 7일 조회 13회 · 방문 12명</p>
         </div>
         <div class="stat">
           <div class="s-top"><span aria-hidden="true">🧴</span>무료체험 수확</div>
@@ -439,16 +438,16 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
           <p class="note">약콩두유 · 닥터시드 (0원)</p>
         </div>
         <div class="stat">
-          <div class="s-top"><span aria-hidden="true">🥛</span>체험단 후기</div>
-          <div class="num">1<small>건 대기</small></div>
-          <p class="note">약콩두유 · 12/10 마감</p>
+          <div class="s-top"><span aria-hidden="true">🌟</span>연우 워크북</div>
+          <div class="num">1<small>탄 배포</small></div>
+          <p class="note">놀이 4종 · 음성 안내</p>
         </div>
       </div>
 
       <div class="card">
         <span class="chip">🗂️ 이번 주 흐름</span>
-        <p class="card-desc" style="margin-top:11px">리뷰 171건을 68건까지 정리해 <b>2,779점</b>을 모았고, 공공 설문은 <b>26건</b>을 응모했어요. 워드프레스는 개편 뒤 매일 1편씩 <b>#411</b>까지 발행됐고, 무료체험은 <b>2건</b>이 0원으로 들어왔어요.</p>
-        <p class="card-sub">기준 시각 2026-11-28 08:56 · 출처 쿠팡·네이버페이·설문 장부·GitHub 발행 로그</p>
+        <p class="card-desc" style="margin-top:11px">리뷰를 <b>69건</b>까지 정리해 <b>3,131점</b>을 모았고, 공공 설문은 <b>30건</b>을 응모했어요. 워드프레스는 <b>#411</b>까지 발행되고 최근 7일 조회수 <b>13회</b>가 처음 잡혔고, 무료체험은 <b>2건</b>이 0원으로 들어왔어요. 오늘은 연우 놀이 워크북 1탄까지 배포했어요.</p>
+        <p class="card-sub">기준 시각 2026-11-28 19:00 · 출처 쿠팡·네이버페이·설문 장부·Jetpack Stats·GitHub 발행 로그</p>
       </div>
     </section>
 
@@ -494,17 +493,20 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
     command: {
       emoji: "🎯", name: "지휘실", sub: "봄이 본부 · 전체 지휘",
       items: [
-        { t: "오늘 07:00 브리핑 발송 완료", d: "동네 날씨·미세먼지, 핵심 뉴스 3건, 노션 일정, 결제 알림까지 한 번에 정리했어요." },
-        { t: "24시간 소스 스캔", d: "메일 2건(모두 알림·광고, 사람 메일 0건) · 노션 수정 2건 · GitHub 자동발행 1회 성공 · 드라이브 변동 0건." },
-        { t: "결정 대기 5건", d: "회의실 탭에 정리해 뒀어요. 지우 님 답만 오면 바로 처리해요." },
-        { t: "오늘 가동 상태", d: "5개 파트 모두 정상. 다음 자동 루틴은 09:00 설문 탐색, 09:01 네이버페이 수거예요." }
+        { t: "오늘 07:00 브리핑 → 19:00 갱신 완료", d: "아침 브리핑에 이어 저녁 7시에 이 화면을 오늘 실측값(리뷰 69건·3,131점, 네이버페이 2,283원, 설문 30건)으로 다시 채웠어요." },
+        { t: "24시간 소스 스캔", d: "메일 2건 모두 알림·광고였고 사람이 보낸 메일은 0건, 노션 변동도 없었어요(마지막 수정 11/27)." },
+        { t: "결정 대기 3건", d: "회의실 탭에 정리해 뒀어요. 소비자보호포털 치환, 연우 학습·놀이 다음 단계, Rank Math 마감이에요." },
+        { t: "오늘의 성과", d: "약콩두유 체험단 포토리뷰 등록(+352점), 윙크 스타일 놀이 워크북 1탄 배포, 워드프레스 조회수 첫 측정까지 마쳤어요." },
+        { t: "다음 자동 루틴", d: "내일 07:00 아침 브리핑 → 09:00 설문·네이버페이 → 14:00 쿠팡 리뷰 순서로 이어져요." }
       ],
       foot: "탭을 눌러 다른 파트도 확인해 보세요.", goto: "meeting", goLabel: "회의실 열기"
     },
     meeting: {
       emoji: "🏛️", name: "대회의실", sub: "중요 결정 · 검토 자리",
       items: [
-        { t: "진행 중", d: "소비자보호포털 초안 2건 검토와 워드프레스 조회수 확인 방법 선택이 여기서 정리돼요." },
+        { t: "진행 중", d: "소비자보호포털 초안 2건의 [당사명]·[대표번호] 치환과 연우 학습지·워크북 다음 단계가 여기서 정리돼요." },
+        { t: "오늘 마감", d: "Rank Math 블랙프라이데이 PRO €3.99/월 프로모가 오늘 19:30에 끝나요." },
+        { t: "오늘 정리된 것", d: "쿠팡 리뷰 14:00 알림은 계속 유지(미작성 0건이면 무음), 워드프레스 조회수는 Jetpack으로 확인하는 걸로 마무리했어요." },
         { t: "지난 회의 성과", d: "11/26 ASAP 정보제공 사실조회 화면기획안(A안)과 안내문 초안을 완성했어요." },
         { t: "남은 확인", d: "[당사명]·[대표번호] 치환, 확인서 직인·전자서명 필요 여부." }
       ],
@@ -514,40 +516,40 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
       emoji: "💰", name: "수익화·블로그", sub: "워드프레스 · 여누데이 · 쿠파스",
       items: [
         { t: "워드프레스 #411 발행", d: "11/27 15:14 「서울시 임산부 교통비 바우처 사용처·신청방법」 자동 발행 성공. 라이브 페이지까지 확인했어요." },
-        { t: "조회수 확인 대기", d: "Search Console(Google 계정)에 lifecarenote.com 속성이 빠져 있어요. yeonuday.tistory.com만 연결돼 있어요." },
+        { t: "조회수 첫 측정", d: "Jetpack Stats 기준 최근 7일(11/22~11/28) 조회수 13회 · 방문자 12명. 이제 막 검색에 색인되기 시작한 단계예요." },
         { t: "네이버 블로그 여누데이", d: "11/23 발달검사 글이 공개됐고(육아 14건·전체 242건), 임시저장 6건이 남아 있어요." },
         { t: "쿠팡파트너스", d: "낮잠이불 첫 판매가 취소돼 누적 0원이에요. 15만 원을 다시 넘겨야 API가 열려요." },
-        { t: "Rank Math", d: "블랙프라이데이 PRO €3.99/월, 오늘 19:30에 끝나요." }
+        { t: "Rank Math", d: "블랙프라이데이 PRO €3.99/월, 오늘 19:30에 끝나요. 무료판으로도 글 발행은 문제없어요." }
       ],
-      foot: "조회수 확인 방법만 골라주시면 이어서 볼게요.", goto: "meeting", goLabel: "방법 고르기"
+      foot: "Search Console 소유권은 나중에 다시 연결해 두면 검색어까지 볼 수 있어요.", goto: "meeting", goLabel: "안건 보기"
     },
     gift: {
       emoji: "🎁", name: "체험단·포인트", sub: "리뷰 · 포인트 · 설문",
       items: [
-        { t: "쿠팡 리뷰 68건 · 2,779점", d: "11/26에 미작성 0건을 찍었어요. 지금은 체험단 후기 1건만 남았어요." },
-        { t: "네이버페이 2,259원", d: "매일 09:01에 무료 클릭 미션만 골라 수거해요. 적립 예정 298원." },
-        { t: "공공기관 설문 26건", d: "11/27에 7건을 더 응모했어요. 발표는 11/26~12/11에 순차로 와요." },
-        { t: "약콩두유 체험단", d: "0원 주문. 사진 보내주시면 200자 이상 후기를 바로 써드려요." },
-        { t: "닥터시드 무료체험", d: "0원 주문. 12/05까지 스마트스토어 사진 5장+100자, 인스타 5컷이 필요해요." }
+        { t: "쿠팡 리뷰 69건 · 3,131점", d: "오늘 약콩두유 포토리뷰(+352점)를 등록하며 3,131점을 넘었어요. 일반 미작성은 '타이거 지능업 만 2세' 1건만 남았어요." },
+        { t: "네이버페이 2,283원", d: "오늘 09:00에 5건 +24원을 수거했어요. 적립 예정 298원은 별도예요." },
+        { t: "공공기관 설문 30건", d: "오늘 4건(서울시농수산식품공사·국민건강보험공단·인천공항공사·국립해양측위정보원)을 더 응모했어요. 발표는 12월 초에 몰려 있어요." },
+        { t: "약콩두유 체험단", d: "별점 5점·사진 2장·335자 포토리뷰 등록 완료. 내일 예정이던 후기 알림은 정리했어요." },
+        { t: "닥터시드 무료체험", d: "0원 주문 완료. 12/05까지 스마트스토어 사진 5장+100자, 인스타 5컷이 필요해요." }
       ],
-      foot: "사진만 주시면 후기 초안은 제가 다 써요.", goto: "work", goLabel: "일정 보기"
+      foot: "닥터시드 사진만 주시면 후기 초안은 제가 다 써요.", goto: "work", goLabel: "일정 보기"
     },
     parenting: {
       emoji: "🧸", name: "연우·육아", sub: "연우 28개월 · 학습·놀이",
       items: [
         { t: "연우 28개월", d: "2024.07.13생 용띠. 어린이집 다니는 중이에요." },
+        { t: "윙크 놀이 워크북 1탄 배포", d: "태블릿에서 바로 여는 워크북을 만들어 올렸어요. 그림 낱말·선 긋기·숫자 색깔·그림자 맞추기 4가지 놀이에 칭찬 스티커 8개와 한국어 음성 안내까지 들어 있어요." },
         { t: "한글 학습지", d: "웅진 한글깨치기 15분 월 47,000원이 추천이에요. 저녁 방문(19시 전후) 조율만 남았어요." },
         { t: "만 2세 워크북 3종", d: "나우에듀 14,900원 · 블루래빗 7,650원 · 지능업 2,700원. 모두 무료배송으로 실측했어요." },
-        { t: "미니게임", d: "동물·한글·풍선 놀이 게임 전달 완료. 단어 추가나 새 게임 중 고르면 이어서 만들게요." },
         { t: "불소도포", d: "11/25 치과 방문 완료. 재방문(2027-01-18·01-25) 알림 등록돼 있어요." }
       ],
-      foot: "학습지·워크북 중 하나만 골라주세요.", goto: "meeting", goLabel: "안건 보기"
+      foot: "워크북 2탄이나 학습지 중 하나만 골라주세요.", goto: "meeting", goLabel: "안건 보기"
     },
     company: {
       emoji: "💼", name: "회사·노션", sub: "오토리스 실무 · 소비자보호",
       items: [
         { t: "노션 고정업무", d: "매월 1일 08:00에 8건(계산서 5·10·15·21·25·28일, 차세 24일, 월초 리포트)을 자동 등록해요." },
-        { t: "지연 1건", d: "11/27 '공직자, 복지부 통보비 리포트'가 미체크로 남아 있어요." },
+        { t: "지연 1건", d: "11/27 '공직자, 복지부 통보비 리포트'가 미체크로 남아 있어요. 오늘 노션 변동은 없었어요." },
         { t: "소비자보호포털 초안", d: "안내문 초안(394줄)과 ASAP 조회 화면 기획안(1,098줄 v1.1) 작성 완료. [당사명] 치환 대기." },
         { t: "ASAP 화면", d: "자사 송·수신 로그 기반 즉시조회 A안을 권장했어요. 실무 확인 5건이 남아 있어요." }
       ],
@@ -556,11 +558,11 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
     schedule: {
       emoji: "📅", name: "일정·예약", sub: "다가오는 알림",
       items: [
-        { t: "11/29 (일) 10:00", d: "약콩두유 체험단 후기 작성 알림" },
         { t: "12/01 (화) 09:50", d: "서울식물원 야간개장 티켓팅 — 12/24 성인 2명, 10:00 오픈" },
         { t: "12/01 (화) 20:00", d: "닥터시드 무료체험 리뷰 알림 (마감 12/05)" },
         { t: "12/02 20:00 · 12/03 18:00", d: "저녁 약속 알림 — 12/03 19:30" },
-        { t: "2027-01-18 · 01-25", d: "연우 불소도포 재방문 알림 (09:00)" }
+        { t: "2027-01-18 · 01-25", d: "연우 불소도포 재방문 알림 (09:00)" },
+        { t: "매일 07:00 · 19:00", d: "지우 비서실 자동 갱신 — 아침 브리핑과 저녁 업데이트" }
       ],
       foot: "모두 자동으로 알려드려요. 따로 챙기지 않으셔도 돼요.", goto: "work", goLabel: "작업실 보기"
     },
@@ -568,8 +570,8 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
       emoji: "☕", name: "라운지", sub: "쉬어가는 자리",
       items: [
         { t: "오늘은 토요일", d: "등록된 약속은 없어요. 오늘은 지우 님 시간으로 쓰세요." },
-        { t: "내일 첫 일정", d: "10:00 약콩두유 후기 알림이 있어요. 사진만 준비해 두시면 돼요." },
-        { t: "봄이 한마디", d: "이번 주 리뷰 68건에 설문 26건이면 충분히 많이 하셨어요. 커피 한 잔 하세요 ☕" }
+        { t: "다음 알림", d: "12/01(화) 09:50 서울식물원 야간개장 티켓팅이에요. 12/24 성인 2명, 10:00 오픈이에요." },
+        { t: "봄이 한마디", d: "오늘 리뷰 69건·3,131점에 연우 워크북까지 만들었으면 충분히 많이 하셨어요. 커피 한 잔 하세요 ☕" }
       ],
       foot: "하고 싶은 일은 메모 탭에 적어두시면 제가 먼저 챙겨요.", goto: "memo", goLabel: "메모 열기"
     }
@@ -728,7 +730,7 @@ textarea:focus{outline:2px solid #e2c79b;outline-offset:1px;background:#fff}
     }
     var seed = [
       { id: "seed1", text: "📌 이 메모는 지우 님 브라우저에만 저장돼요. 봄이는 볼 수 없으니, 꼭 챙겨야 할 일은 채팅으로도 알려주세요.", ts: Date.now() - 3600000 },
-      { id: "seed2", text: "🥛 약콩두유 실물 사진 보내고 200자 후기 요청하기", ts: Date.now() - 1800000 }
+      { id: "seed2", text: "🌟 연우 워크북 태블릿 홈 화면에 추가해두기", ts: Date.now() - 1800000 }
     ];
     storeSet(MEMO_KEY, JSON.stringify(seed));
     return seed;
